@@ -6,10 +6,6 @@ Welcome to my personal portfolio website! This website showcases my introduction
 
 [Visit My Portfolio](https://porfolio-seven-sage.vercel.app/)
 
-## 📸 Website Preview
-
-![Portfolio Website](Picture.png.png)
-
 ## ✨ Features
 
 - Modern and clean user interface.
