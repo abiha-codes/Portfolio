@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="images/logo2.jpeg" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <!-- <p>Frontend Developer</p> -->
+            <h1>Hi, I'm Abiha Nadeem<br><span>FRONTEND DEVELOPER</span></h1>
+        </div>    
+
+        <div class="header-image">
+    <img src="images/header.png" alt="Developer Image">
+</div>
+
+    </div>
+</div>
+<!-- -------------about-------------- -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/aboutpic.jpeg">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p> Hi, I'm Abiha — a creative and detail-oriented Frontend Developer passionate about building modern, responsive, and visually engaging websites. I specialize in creating smooth user experiences with clean design and interactive functionality using HTML, CSS, JavaScript, and API integration.
+                    I enjoy transforming ideas into professional digital experiences that not only look great but also perform seamlessly across all devices. From personal portfolios to dynamic web projects, I focus on writing clean code, creating attractive interfaces, and delivering high-quality results.
+                    Currently, I’m expanding my expertise through real-world projects and internships while continuously learning new technologies and design trends. I’m always open to collaborating on exciting projects and helping clients bring their vision to life with creative and user-friendly web solutions.
+                   .Turning ideas into modern digital experiences.
+                 </p>
+
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="openTab('skills')">Skills</p>
+                    <p class="tab-links" onclick="openTab('experience')">Experiance</p>
+                    <p class="tab-links" onclick="openTab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                     <ul> 
+                        <li><span>WEB DEVELOPMENT</span><br>Building fast modern and responsive websites with clean code.</li>
+                        <li><span>UI/UX AND API INTEGRATION</span><br>Creating smooth interfaces with dynamic features.</li>
+                        <li><span>PASSIONATE LEARNER</span><br>Constantly enhancing my development and design skills.</li>
+                     </ul>  
+                </div>
+                 <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>REAL PROJECT EXPERIENCE</span><br>Working on portfolio and real projects.</li>
+                        <li><span>WEB DEVELOPMENT INTERN</span><br>Building modern websites with clean ui.</li>
+                        <li><span>CONTINUOUS LEARNING</span><br>Explore modern tecnologies and improving skills.</li>
+                    </ul>
+                </div>
+                 <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>STUDENT</span><br>Currently pursuing my education while building my knowledge in modern technology and continuously learning web development. 
+                            Passionate about creating creative digital experiences and growing through real-world projects and new challenges.</li>
+                        <!-- <li><span>Web Designer</span><br>Designing websites and many more</li> -->
+                        <!-- <li><span>Web Development</span><br>Designing websites and many more</li> -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ---------------------services---------------------- -->
+
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fas fa-code"></i>
+                <h2>Web Development</h2>
+                <p>I build modern, fast, and fully responsive websites that deliver smooth performance and great user experience.</p>
+                <!-- <a href="#">Learn more</a> -->
+            </div>
+            <div>
+                <i class="fas fa-paint-brush"></i>
+                <h2>Web Design</h2>
+                <p>I design clean, modern, and visually appealing website layouts focused on strong UI and user engagement.</p>
+                <!-- <a href="#">Learn more</a> -->
+            </div>
+            <div>
+                <i class="fa-solid fa-mobile"></i>
+                <h2>Responsive design</h2>
+                 <p>I create modern, mobile-friendly websites that adapt perfectly to all devices. With fast loading speeds, clean layouts, and excellent user experience.</p>
+                <!-- <a href="#">Learn more</a> -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- -------------------portfolio------------------------ -->
+
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/picw.jpeg">
+                <div class="layer">
+                    <h3>CALCULATER</h3>
+                    <p>A responsive calculater designed with a clean, appetizing UI.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></wa-icon></a>
+                </div>
+            </div> 
+            <div class="work">
+                <img src="images/picw.jpeg">
+                <div class="layer">
+                    <h3>PORTFOLIO WEBSITE</h3>
+                    <p>Portfolio Website
+                    A personal portfolio website built to highlight skills, projects, and experience with a clean and professional user interface.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></wa-icon></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/picw.jpeg">
+                <div class="layer">
+                    <h3>IMAGE GALLERY</h3>
+                    <p>An interactive and responsive image gallery that allows smooth navigation, hover effects, and an engaging visual experience.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></wa-icon></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+
+    <!-- ----------------contact---------------------- -->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fas fa-paper-plane"></i>abihanadeem766@gmail.com</p>
+                    <p><i class="fa-brands fa-whatsapp"></i>></i>03707423715</p>
+                    <div class="social-icon">
+                        <!-- <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a> -->
+                        <a href="https://www.linkedin.com/"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/"><i class="fab fa-github"></i></a>
+                    </div>
+                    <a href="cv.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form>
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+         <div class="copyright">
+            <p>CREATED BY Abiha Nadeem <i class="fas fa-heart"></i> ALL RIGHTS RESERVED.</p>
+        </div>
+    </div>
+
+
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function openTab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+</script>
+
+<script>
+
+
+var sidemenu =document.getElementById("sidemenu")
+
+function openmenu(){
+    sidemenu.style.right = "0";
+}
+
+function closemenu(){
+    sidemenu.style.right = "-200px";
+}
+
+</script>
+
+</body>
+</html>
