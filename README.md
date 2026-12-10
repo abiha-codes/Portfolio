@@ -8,7 +8,7 @@ Welcome to my personal portfolio website! This website showcases my introduction
 
 ## 📸 Website Preview
 
-![Portfolio Website](./Picture.png)
+![Portfolio Website](Picture.png)
 
 ## ✨ Features
 
